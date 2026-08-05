@@ -1,0 +1,1 @@
+const a=['Hardware Enthusiast','C++ Programmer','Varsity Basketball Player'];let i=0;setInterval(()=>{document.getElementById('typing').textContent=a[i++%a.length]},1500)
